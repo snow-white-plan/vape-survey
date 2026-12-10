@@ -48,13 +48,13 @@
       "id": "A2",
       "page": 1,
       "prepost": false,
-      "type": "single",
-      "option_set": "role",
+      "type": "select",
+      "option_set": "township",
       "required": true,
       "min": "",
       "max": "",
-      "zh_text": "A2. 您目前的身分？",
-      "en_text": "A2. What is your role?",
+      "zh_text": "A2. 請問您目前居住於哪個鄉鎮市？（單選）",
+      "en_text": "A2. Which city or township do you currently live in? (Select one.)",
       "hint_zh": "",
       "hint_en": "",
       "unit_zh": "",
@@ -70,17 +70,17 @@
       "id": "A3",
       "page": 1,
       "prepost": false,
-      "type": "number",
-      "option_set": "",
+      "type": "single",
+      "option_set": "role",
       "required": true,
-      "min": 6,
-      "max": 100,
-      "zh_text": "A3. 您的實際年齡？（實歲）",
-      "en_text": "A3. How old are you? (completed years)",
+      "min": "",
+      "max": "",
+      "zh_text": "A3. 您目前的身分？",
+      "en_text": "A3. What is your role?",
       "hint_zh": "",
       "hint_en": "",
-      "unit_zh": "歲",
-      "unit_en": "years",
+      "unit_zh": "",
+      "unit_en": "",
       "correct_answer": "",
       "reveal": false,
       "explain_zh": "",
@@ -92,17 +92,17 @@
       "id": "A4",
       "page": 1,
       "prepost": false,
-      "type": "single",
-      "option_set": "gender",
-      "required": false,
-      "min": "",
-      "max": "",
-      "zh_text": "A4. 您的性別？",
-      "en_text": "A4. Gender (optional)",
+      "type": "number",
+      "option_set": "",
+      "required": true,
+      "min": 6,
+      "max": 100,
+      "zh_text": "A4. 您的實際年齡？（實歲）",
+      "en_text": "A4. How old are you? (completed years)",
       "hint_zh": "",
       "hint_en": "",
-      "unit_zh": "",
-      "unit_en": "",
+      "unit_zh": "歲",
+      "unit_en": "years",
       "correct_answer": "",
       "reveal": false,
       "explain_zh": "",
@@ -115,12 +115,12 @@
       "page": 1,
       "prepost": false,
       "type": "single",
-      "option_set": "use",
+      "option_set": "gender",
       "required": false,
       "min": "",
       "max": "",
-      "zh_text": "A5. 您是否曾經使用電子煙？",
-      "en_text": "A5. Have you ever used an e-cigarette? (optional)",
+      "zh_text": "A5. 您的性別？",
+      "en_text": "A5. Gender (optional)",
       "hint_zh": "",
       "hint_en": "",
       "unit_zh": "",
@@ -130,6 +130,28 @@
       "explain_zh": "",
       "explain_en": "",
       "order": 6,
+      "active": true
+    },
+    {
+      "id": "A6",
+      "page": 1,
+      "prepost": false,
+      "type": "single",
+      "option_set": "use",
+      "required": false,
+      "min": "",
+      "max": "",
+      "zh_text": "A6. 您是否曾經使用電子煙？",
+      "en_text": "A6. Have you ever used an e-cigarette? (optional)",
+      "hint_zh": "",
+      "hint_en": "",
+      "unit_zh": "",
+      "unit_en": "",
+      "correct_answer": "",
+      "reveal": false,
+      "explain_zh": "",
+      "explain_en": "",
+      "order": 7,
       "active": true
     },
     {
@@ -151,7 +173,7 @@
       "reveal": false,
       "explain_zh": "",
       "explain_en": "",
-      "order": 7,
+      "order": 8,
       "active": true
     },
     {
@@ -173,7 +195,7 @@
       "reveal": true,
       "explain_zh": "",
       "explain_en": "",
-      "order": 8,
+      "order": 9,
       "active": true
     },
     {
@@ -487,6 +509,118 @@
       "has_other": false
     },
     {
+      "set": "township",
+      "value": "1",
+      "zh_label": "竹北市",
+      "en_label": "Zhubei City",
+      "order": 1,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "2",
+      "zh_label": "竹東鎮",
+      "en_label": "Zhudong Township",
+      "order": 2,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "3",
+      "zh_label": "新埔鎮",
+      "en_label": "Xinpu Township",
+      "order": 3,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "4",
+      "zh_label": "關西鎮",
+      "en_label": "Guanxi Township",
+      "order": 4,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "5",
+      "zh_label": "湖口鄉",
+      "en_label": "Hukou Township",
+      "order": 5,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "6",
+      "zh_label": "新豐鄉",
+      "en_label": "Xinfeng Township",
+      "order": 6,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "7",
+      "zh_label": "芎林鄉",
+      "en_label": "Qionglin Township",
+      "order": 7,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "8",
+      "zh_label": "橫山鄉",
+      "en_label": "Hengshan Township",
+      "order": 8,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "9",
+      "zh_label": "北埔鄉",
+      "en_label": "Beipu Township",
+      "order": 9,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "10",
+      "zh_label": "寶山鄉",
+      "en_label": "Baoshan Township",
+      "order": 10,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "11",
+      "zh_label": "峨眉鄉",
+      "en_label": "Emei Township",
+      "order": 11,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "12",
+      "zh_label": "尖石鄉",
+      "en_label": "Jianshi Township",
+      "order": 12,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "13",
+      "zh_label": "五峰鄉",
+      "en_label": "Wufeng Township",
+      "order": 13,
+      "has_other": false
+    },
+    {
+      "set": "township",
+      "value": "14",
+      "zh_label": "其他縣市或地區（非新竹縣）",
+      "en_label": "Other cities, counties, or areas (outside Hsinchu County)",
+      "order": 14,
+      "has_other": false
+    },
+    {
       "set": "gender",
       "value": "1",
       "zh_label": "男",
@@ -682,7 +816,7 @@
   "settings": [
     {
       "key": "questions_version",
-      "value": "2026-10-16-v1"
+      "value": "2026-12-10-v1"
     },
     {
       "key": "title_zh",

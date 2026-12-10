@@ -174,7 +174,7 @@ function describe_(headers) {
     if (m[3]) return safe_(stage + text + '：選「其他」時填寫的內容');
     let desc = stage + text;
     const opts = (options[q.option_set] || []).slice().sort(function (a, b) { return Number(a.order) - Number(b.order); });
-    if (q.type === 'single' && opts.length) {
+    if ((q.type === 'single' || q.type === 'select') && opts.length) {
       desc += '\n選項：' + opts.map(function (o) { return o.value + '=' + o.zh_label; }).join('；');
     }
     if (q.type === 'number' && q.unit_zh) desc += '（單位：' + q.unit_zh + '）';

@@ -1,12 +1,13 @@
 ﻿id,page,prepost,type,option_set,required,min,max,zh_text,en_text,hint_zh,hint_en,unit_zh,unit_en,correct_answer,reveal,explain_zh,explain_en,order,active
 hA,1,FALSE,heading,,FALSE,,,A. 基本資料,A. Participant Profile,,,,,,FALSE,,,1,TRUE
 A1,1,FALSE,single,channel,TRUE,,,A1. 請問您主要透過何種管道得知本次電子煙衛教活動？（請選一項）,A1. What was the main way you learned about this e-cigarette education activity? (Choose one),,,,,,FALSE,,,2,TRUE
-A2,1,FALSE,single,role,TRUE,,,A2. 您目前的身分？,A2. What is your role?,,,,,,FALSE,,,3,TRUE
-A3,1,FALSE,number,,TRUE,6,100,A3. 您的實際年齡？（實歲）,A3. How old are you? (completed years),,,歲,years,,FALSE,,,4,TRUE
-A4,1,FALSE,single,gender,FALSE,,,A4. 您的性別？,A4. Gender (optional),,,,,,FALSE,,,5,TRUE
-A5,1,FALSE,single,use,FALSE,,,A5. 您是否曾經使用電子煙？,A5. Have you ever used an e-cigarette? (optional),,,,,,FALSE,,,6,TRUE
-hB,1,FALSE,heading,,FALSE,,,B. 基本認知,B. Basic Product Knowledge,,,,,,FALSE,,,7,TRUE
-B1,1,FALSE,single,b1,TRUE,,,B1. 下列何者正確描述電子煙與加熱菸的差異？,B1. Which statement correctly describes the difference between e-cigarettes and heated tobacco products?,,,,,B,TRUE,,,8,TRUE
+A2,1,FALSE,select,township,TRUE,,,A2. 請問您目前居住於哪個鄉鎮市？（單選）,A2. Which city or township do you currently live in? (Select one.),,,,,,FALSE,,,3,TRUE
+A3,1,FALSE,single,role,TRUE,,,A3. 您目前的身分？,A3. What is your role?,,,,,,FALSE,,,4,TRUE
+A4,1,FALSE,number,,TRUE,6,100,A4. 您的實際年齡？（實歲）,A4. How old are you? (completed years),,,歲,years,,FALSE,,,5,TRUE
+A5,1,FALSE,single,gender,FALSE,,,A5. 您的性別？,A5. Gender (optional),,,,,,FALSE,,,6,TRUE
+A6,1,FALSE,single,use,FALSE,,,A6. 您是否曾經使用電子煙？,A6. Have you ever used an e-cigarette? (optional),,,,,,FALSE,,,7,TRUE
+hB,1,FALSE,heading,,FALSE,,,B. 基本認知,B. Basic Product Knowledge,,,,,,FALSE,,,8,TRUE
+B1,1,FALSE,single,b1,TRUE,,,B1. 下列何者正確描述電子煙與加熱菸的差異？,B1. Which statement correctly describes the difference between e-cigarettes and heated tobacco products?,,,,,B,TRUE,,,9,TRUE
 hC,2,TRUE,heading,,FALSE,,,C. 電子煙危害知識,C. Vaping Knowledge,,,,,,FALSE,,,1,TRUE
 K1,2,TRUE,single,tf,TRUE,,,K1. 電子煙只是水蒸氣，對身體沒有危害？,K1. E-cigarettes produce only water vapor and are harmless to health.,,,,,F,TRUE,電子煙產生的不是單純的水蒸氣，而是含有尼古丁、超細懸浮微粒、重金屬及其他化學物質的氣溶膠，會危害使用者及身旁的人。,"E-cigarettes do not produce just water vapor. Their aerosol can contain nicotine, ultrafine particles, heavy metals and other chemicals that can harm users and people nearby.",2,TRUE
 hD,2,TRUE,heading,,FALSE,,,"D. 健康信念

@@ -18,7 +18,7 @@ function payload(i) {
     client_time: new Date().toISOString(),
     user_agent: "stress-test",
     website: "",
-    data: { consent: "1", A1: "1", A2: "1", A3: String(10 + (i % 60)), K1_pre: "F", H1_pre: "3", pre_duration: 12.3 }
+    data: { consent: "1", A1: "1", A2: String(1 + (i % 14)), A3: "1", A4: String(10 + (i % 60)), K1_pre: "F", H1_pre: "3", pre_duration: 12.3 }
   };
 }
 

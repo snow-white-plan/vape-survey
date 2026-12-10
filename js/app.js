@@ -31,6 +31,7 @@
       required: "此題為必填",
       requiredNote: " 為必填題",
       otherRequired: "請填寫「其他」的內容",
+      selectPlaceholder: "請選擇",
       numberRange: (min, max) => `請輸入 ${min} 到 ${max} 之間的整數`,
       consent: "我已閱讀上述說明，同意參加",
       consentRequired: "請勾選同意後再繼續",
@@ -64,6 +65,7 @@
       required: "This question is required",
       requiredNote: " Required",
       otherRequired: "Please specify \"Other\"",
+      selectPlaceholder: "Please select",
       numberRange: (min, max) => `Please enter a whole number from ${min} to ${max}`,
       consent: "I have read the information above and agree to take part",
       consentRequired: "Please tick the box to continue",
@@ -283,6 +285,23 @@
     return box;
   }
 
+  function renderSelect(q) {
+    const select = el(
+      "select",
+      {
+        class: "select-input",
+        onchange: (e) => {
+          setAnswer(q.key, e.target.value);
+          clearError(q.key);
+        }
+      },
+      el("option", { value: "" }, ui().selectPlaceholder),
+      optionsFor(q).map((o) => el("option", { value: o.value }, plain(txt(o, "label"))))
+    );
+    select.value = state.answers[q.key] || "";
+    return select;
+  }
+
   function renderNumber(q) {
     const unit = txt(q, "unit");
     const input = el("input", {
@@ -317,7 +336,7 @@
 
   function renderQuestion(q) {
     if (q.type === "heading") return renderHeading(q);
-    const body = q.type === "number" ? renderNumber(q) : q.type === "text" ? renderText(q) : renderSingle(q);
+    const body = q.type === "number" ? renderNumber(q) : q.type === "text" ? renderText(q) : q.type === "select" ? renderSelect(q) : renderSingle(q);
     return el(
       "fieldset",
       { class: "q", "data-key": q.key },

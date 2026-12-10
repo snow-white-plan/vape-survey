@@ -10,6 +10,20 @@ role,3,家長,Parent,3,FALSE
 role,4,老師,Teacher,4,FALSE
 role,5,職場成人,Working adult,5,FALSE
 role,6,社區民眾／其他,Community member/other,6,FALSE
+township,1,竹北市,Zhubei City,1,FALSE
+township,2,竹東鎮,Zhudong Township,2,FALSE
+township,3,新埔鎮,Xinpu Township,3,FALSE
+township,4,關西鎮,Guanxi Township,4,FALSE
+township,5,湖口鄉,Hukou Township,5,FALSE
+township,6,新豐鄉,Xinfeng Township,6,FALSE
+township,7,芎林鄉,Qionglin Township,7,FALSE
+township,8,橫山鄉,Hengshan Township,8,FALSE
+township,9,北埔鄉,Beipu Township,9,FALSE
+township,10,寶山鄉,Baoshan Township,10,FALSE
+township,11,峨眉鄉,Emei Township,11,FALSE
+township,12,尖石鄉,Jianshi Township,12,FALSE
+township,13,五峰鄉,Wufeng Township,13,FALSE
+township,14,其他縣市或地區（非新竹縣）,"Other cities, counties, or areas (outside Hsinchu County)",14,FALSE
 gender,1,男,Male,1,FALSE
 gender,2,女,Female,2,FALSE
 gender,3,其他,Other,3,FALSE

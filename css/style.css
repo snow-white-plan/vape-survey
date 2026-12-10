@@ -617,7 +617,8 @@ body {
 
 .other-input,
 .num-input,
-.text-input {
+.text-input,
+.select-input {
   width: 100%;
   padding: 12px 14px;
   border: 2px solid var(--line);
@@ -640,6 +641,11 @@ body {
   text-align: center;
 }
 
+.select-input {
+  font-size: 18px;
+  color: var(--text);
+}
+
 .unit {
   font-weight: 700;
   color: var(--muted);
@@ -647,7 +653,8 @@ body {
 
 .other-input:focus,
 .num-input:focus,
-.text-input:focus {
+.text-input:focus,
+.select-input:focus {
   outline: none;
   border-color: var(--forest);
   box-shadow: 0 0 0 4px rgba(140, 194, 106, 0.3);
