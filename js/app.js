@@ -15,6 +15,10 @@
     zh: "img/B1_explain_zh.png",
     en: "img/B1_explain_en.png"
   };
+  const PRINCIPLE_IMG = {
+    zh: "img/principle_zh.png",
+    en: "img/principle_en.png"
+  };
 
   const UI = {
     zh: {
@@ -612,7 +616,7 @@
         el(
           "section",
           { class: "promo" },
-          el("img", { class: "promo-art", src: "img/principle.png", alt: ui().promoAlt })
+          el("img", { class: "promo-art", src: PRINCIPLE_IMG[state.lang], alt: ui().promoAlt })
         ),
         el("p", { class: "funding" }, ui().funding),
         el(
