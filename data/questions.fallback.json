@@ -457,25 +457,33 @@
     {
       "set": "role",
       "value": "3",
-      "zh_label": "家長／老師",
-      "en_label": "Parent/teacher",
+      "zh_label": "家長",
+      "en_label": "Parent",
       "order": 3,
       "has_other": false
     },
     {
       "set": "role",
       "value": "4",
-      "zh_label": "職場成人",
-      "en_label": "Working adult",
+      "zh_label": "老師",
+      "en_label": "Teacher",
       "order": 4,
       "has_other": false
     },
     {
       "set": "role",
       "value": "5",
+      "zh_label": "職場成人",
+      "en_label": "Working adult",
+      "order": 5,
+      "has_other": false
+    },
+    {
+      "set": "role",
+      "value": "6",
       "zh_label": "社區民眾／其他",
       "en_label": "Community member/other",
-      "order": 5,
+      "order": 6,
       "has_other": false
     },
     {

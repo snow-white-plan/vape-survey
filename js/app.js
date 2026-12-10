@@ -43,6 +43,7 @@
       restart: "開始新的填答",
       restartConfirm: "確定要開始新的填答嗎？",
       promoAlt: "電子煙三不政策：不嘗試、不購買、不推薦",
+      funding: "經費由菸品健康福利捐補助 廣告",
       statusPending: (n) => `資料上傳中（${n}）…`,
       statusRetry: (n) => `網路不穩，將自動重試（尚有 ${n} 筆）`,
       statusSaved: "資料已上傳",
@@ -75,6 +76,7 @@
       restart: "Start a new response",
       restartConfirm: "Start a new response?",
       promoAlt: "Three no's for e-cigarettes: don't try, buy, or recommend",
+      funding: "Funded by the Tobacco Health and Welfare Surcharge\n(Advertisement)",
       statusPending: (n) => `Uploading (${n})…`,
       statusRetry: (n) => `Connection unstable, retrying automatically (${n} left)`,
       statusSaved: "Responses uploaded",
@@ -612,6 +614,7 @@
           { class: "promo" },
           el("img", { class: "promo-art", src: "img/principle.png", alt: ui().promoAlt })
         ),
+        el("p", { class: "funding" }, ui().funding),
         el(
           "button",
           {

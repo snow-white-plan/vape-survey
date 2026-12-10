@@ -6,9 +6,10 @@ channel,4,網路或社群媒體,Website or social media,4,FALSE
 channel,5,其他,Other,5,TRUE
 role,1,國中生,Junior high student,1,FALSE
 role,2,高中職生,Senior high/vocational student,2,FALSE
-role,3,家長／老師,Parent/teacher,3,FALSE
-role,4,職場成人,Working adult,4,FALSE
-role,5,社區民眾／其他,Community member/other,5,FALSE
+role,3,家長,Parent,3,FALSE
+role,4,老師,Teacher,4,FALSE
+role,5,職場成人,Working adult,5,FALSE
+role,6,社區民眾／其他,Community member/other,6,FALSE
 gender,1,男,Male,1,FALSE
 gender,2,女,Female,2,FALSE
 gender,3,其他,Other,3,FALSE

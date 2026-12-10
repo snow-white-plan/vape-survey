@@ -902,6 +902,14 @@ body {
   margin: 0 auto;
 }
 
+.funding {
+  margin: 16px auto 0;
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  white-space: pre-line;
+}
+
 .done .btn {
   max-width: 280px;
   margin: 40px auto 20px;
