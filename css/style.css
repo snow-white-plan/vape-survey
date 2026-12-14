@@ -745,6 +745,14 @@ body {
   display: block;
 }
 
+.video-harms {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 16px 0 0;
+  border-radius: var(--radius);
+}
+
 .video-hint {
   margin: 16px 0 0;
   padding: 10px 14px;

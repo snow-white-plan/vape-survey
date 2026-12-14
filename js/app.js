@@ -562,7 +562,12 @@
       hint.textContent = ui().videoError;
       next.disabled = false;
     });
-    pageShell(3, el("div", { class: "video-wrap" }, video), hint, next);
+    const harms = el("img", {
+      class: "video-harms",
+      src: `img/harms_${state.lang === "en" ? "en" : "zh"}.png`,
+      alt: state.lang === "en" ? "The Harms of E-Cigarettes" : "電子煙的危害"
+    });
+    pageShell(3, el("div", { class: "video-wrap" }, video), harms, hint, next);
   }
 
   function renderReveal() {
